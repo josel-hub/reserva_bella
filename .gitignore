@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+.firebase/
+firebaserc
+service-account*.json
+*credentials*.json
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
