@@ -13,6 +13,7 @@ Permitir que profesionales consulten disponibilidad, reserven salas por un perio
 - [Guía: subir este proyecto a GitHub](docs/guia-github.md)
 - [Especificación funcional](docs/especificacion-funcional.md)
 - [Arquitectura e infraestructura Firebase](docs/arquitectura.md)
+- [Guía Firebase: servicios, costes, base de datos, autenticación y permisos por centro](docs/firebase/README.md)
 - [Modelo de datos Firestore](docs/modelo-firestore.md)
 - [Flujo de reservas, disponibilidad y pagos](docs/flujo-reservas.md)
 - [Reglas de negocio por definir](docs/reglas-negocio.md)
